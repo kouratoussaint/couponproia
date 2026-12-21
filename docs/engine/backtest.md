@@ -1,4 +1,4 @@
-# Backtest poisson-1.1 contre poisson-2.0 (2026-12-14T20:57 UTC)
+# Backtest poisson-1.1 contre poisson-2.0 (2026-12-21T11:53 UTC)
 
 Matchs évalués : saison 2026 (réglage) 2791, saison 2027 (validation) 74. Avant chaque match, au moins 30 matchs de la même saison.
 
